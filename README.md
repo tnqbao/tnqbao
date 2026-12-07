@@ -15,7 +15,7 @@
       <img src="https://streak-stats.demolab.com?user=tnqbao&card_width=380&hide_border=true" alt="GitHub streak statistics for tnqbao" width="100%" />
     </td>
     <td width="50%" valign="top" align="center">
-      <h3>Most Used Languages</h3>
+      <h3>Languages Across Repositories</h3>
       <img src="./languages.svg" alt="Most used programming languages in public repositories" width="100%" />
     </td>
   </tr>
